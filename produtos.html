@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Produtos</title>
+</head>
+<body>
+
+<header>
+    <h1>Nossos Produtos</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="contato.html">Contato</a>
+    <a href="login.html">Login</a>
+</nav>
+
+
+<section>
+
+    <section class="produtos">
+
+  <div class="produto">
+      <img src="https://cdn.sistemawbuy.com.br/arquivos/b7cfcf4b6f8ad29d99ba7f1434a89c9b/produtos/64308e7a54a24/headset-gamer-knup-491-azul-643c66a73138a.png" alt="Headset Gamer">
+      <h3>Headset Gamer</h3>
+      <p>R$ 120</p>
+      <button onclick="adicionarAoCarrinho('Headset Gamer', 120)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://cdn.dooca.store/151246/products/acngenlakmrzibwqxgkz8vo3qdngyt1a7uoq_1600x1600+fill_ffffff.jpg?v=1722829851" alt="Mouse Sem Fio">
+      <h3>Mouse Sem Fio</h3>
+      <p>R$ 80</p>
+      <button onclick="adicionarAoCarrinho('Mouse Sem Fio', 80)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://cdn.sistemawbuy.com.br/arquivos/a4456ac015133534fb513a1cb95ceb43/produtos/67008d67b40ea/tec-tom-3-6700941d8ca52.jpg" alt="Teclado Mecânico">
+      <h3>Teclado Mecânico</h3>
+      <p>R$ 150</p>
+      <button onclick="adicionarAoCarrinho('Teclado Mecânico', 150)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/71ykICDpB8L._AC_SY300_SX300_QL70_ML2_.jpg" alt="Smartwatch">
+      <h3>Smartwatch</h3>
+      <p>R$ 300</p>
+      <button onclick="adicionarAoCarrinho('Smartwatch', 300)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://down-br.img.susercontent.com/file/br-11134201-23030-4ss2wpi5fqov6c" alt="Caixa de Som Bluetooth">
+      <h3>Caixa de Som Bluetooth</h3>
+      <p>R$ 180</p>
+      <button onclick="adicionarAoCarrinho('Caixa de Som Bluetooth', 180)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/616SVXyklqL._AC_SY300_SX300_QL70_ML2_.jpg" alt="Powerbank 20000mAh">
+      <h3>Powerbank 20000mAh</h3>
+      <p>R$ 150</p>
+      <button onclick="adicionarAoCarrinho('Powerbank 20000mAh', 150)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/61qMLLZH1hL.jpg" alt="Fone Bluetooth">
+      <h3>Fone Bluetooth</h3>
+      <p>R$ 90</p>
+      <button onclick="adicionarAoCarrinho('Fone Bluetooth', 90)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHbzY-_UD-RqltvLFE_SIksEesvKrKH7Ggjw&s"alt="Webcam Full HD">
+      <p>R$ 160</p>
+      <button onclick="adicionarAoCarrinho('Webcam Full HD', 160)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://emania.vteximg.com.br/arquivos/ids/228785" alt="Carregador Turbo">
+      <h3>Carregador Turbo</h3>
+      <p>R$ 70</p>
+      <button onclick="adicionarAoCarrinho('Carregador Turbo', 70)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://images.tcdn.com.br/img/img_prod/1333907/hd_externo_1tb_type_c_exbom_15203_1_5e07320570ab72b9617a9c6e3818ebcd.jpg" alt="HD Externo 1TB">
+      <h3>HD Externo 1TB</h3>
+      <p>R$ 350</p>
+      <button onclick="adicionarAoCarrinho('HD Externo 1TB', 350)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/516xwaQqebL._AC_SY741_.jpg" alt="Pendrive 64GB">
+      <h3>Pendrive 64GB</h3>
+      <p>R$ 40</p>
+      <button onclick="adicionarAoCarrinho('Pendrive 64GB', 40)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY300_SX300_QL70_ML2_.jpg" alt="Monitor 24&quot;">
+      <h3>Monitor 24"</h3>
+      <p>R$ 780</p>
+      <button onclick="adicionarAoCarrinho('Monitor 24', 780)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.magazineluiza.com.br/a-static/420x420/notebook-lenovo-ideapad-1i-intel-core-i5-8gb-ram-ssd-512gb-windows-11-156-15iau7/magazineluiza/238006100/17c42205bcab59aafd9cdda3d73036da.jpg" alt="Notebook i5">
+      <h3>Notebook i5</h3>
+      <p>R$ 2600</p>
+      <button onclick="adicionarAoCarrinho('Notebook i5', 2600)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/51+MAB1X17L._AC_SY300_SX300_QL70_ML2_.jpg" alt="Tablet 10&quot;">
+      <h3>Tablet 10"</h3>
+      <p>R$ 900</p>
+      <button onclick="adicionarAoCarrinho('Tablet 10', 900)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://images.tcdn.com.br/img/img_prod/406359/cabo_20w_usb_tipo_c_x_usb_tipo_c_1_metro_carga_rapida_usb_c_x_usb_c_exbom_cbx_pd01tca_6889_1_c06122b32bb8da56139fe1c191f3e237.jpg" alt="Cabo USB-C">
+      <h3>Cabo USB-C</h3>
+      <p>R$ 25</p>
+      <button onclick="adicionarAoCarrinho('Cabo USB-C', 25)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://images.tcdn.com.br/img/img_prod/406359/suporte_veicular_universal_para_celular_com_trava_automatica_e_haste_flexivel_de_metal_exbom_sp_t24_2413_1_8e2d98beab0cd2e1489c1b4a21d1b867_20220707124648.jpg" alt="Suporte para Celular">
+      <h3>Suporte para Celular</h3>
+      <p>R$ 30</p>
+      <button onclick="adicionarAoCarrinho('Suporte para Celular', 30)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://m.media-amazon.com/images/I/61Hyezc7WgL._AC_SY300_SX300_QL70_ML2_.jpg" alt="Roteador Wi-Fi">
+      <h3>Roteador Wi-Fi</h3>
+      <p>R$ 120</p>
+      <button onclick="adicionarAoCarrinho('Roteador Wi-Fi', 120)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/w/d/wds480g3g0a2.jpg" alt="SSD 480GB">
+      <h3>SSD 480GB</h3>
+      <p>R$ 210</p>
+      <button onclick="adicionarAoCarrinho('SSD 480GB', 210)">Adicionar ao Carrinho</button>
+  </div>
+
+<div class="produto">
+      <img src="https://m.media-amazon.com/images/I/41uMcSPiYAL._AC_SX679_.jpg" alt="iphone 17">
+      <h3>iphone 17</h3>
+      <p>R$ 10000</p>
+      <button onclick="adicionarAoCarrinho('iphone 17', 10000)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://melhorenvio.com.br/blog/wp-content/uploads/2022/12/caixa-de-som-eletronicos-mais-vendidos-da-internet-blog-melhor-envio.webp" alt="JBL bombox 2">
+      <h3>JBL bombox 2</h3>
+      <p>R$900</p>
+      <button onclick="adicionarAoCarrinho('JBL bombox ',900)">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://www.victoriastore.com.br/storage/images/products/1719847834mMb0uC6e.png" alt="TV box ">
+      <h3>TV box </h3>
+      <p>R$70 </p>
+      <button onclick="adicionarAoCarrinho('TV box ',70 )">Adicionar ao Carrinho</button>
+  </div>
+
+  <div class="produto">
+      <img src="https://images5.kabum.com.br/produtos/fotos/sync_mirakl/464445/xlarge/Echo-Dot-5-Gera-o-Amazon-com-Alexa-Smart-Speaker-Preto_1761594815.jpg" alt="alexa">
+      <h3>alexa</h3>
+      <p>R$800 </p>
+      <button onclick="adicionarAoCarrinho('alexa',800 )">Adicionar ao Carrinho</button>
+  </div>
+
+<div class="produto">
+      <img src="https://lojasbecker.vtexassets.com/arquivos/ids/4298288-1600-auto?v=638956312851630000&width=1600&height=auto&aspect=true" alt="Geladeira Brastemp Frost Free Inverse 554 Litros 3 Portas BRO85 - Inox">
+      <h3>Geladeira Brastemp Frost Free Inverse 554 Litros 3 Portas BRO85 - Inox</h3>
+      <p>R$6000 </p>
+      <button onclick="adicionarAoCarrinho('Geladeira Brastemp Frost Free Inverse 554 Litros 3 Portas BRO85 - Inox',6000 )">Adicionar ao Carrinho</button>
+  </div>
+
+<div class="produto">
+      <img src="https://m.media-amazon.com/images/I/51KPNZgowTL._AC_SX679_.jpg" alt="Lavadora Digital Inverter WW11T Inox 11kg 220V ">
+      <h3>Lavadora Digital Inverter WW11T Inox 11kg 220V </h3>
+      <p>R$2700 </p>
+      <button onclick="adicionarAoCarrinho('Lavadora Digital Inverter WW11T Inox 11kg 220V ',2700 )">Adicionar ao Carrinho</button>
+  </div>
+
+<div class="produto">
+      <img src="https://m.media-amazon.com/images/I/71dy2EYcvzL._AC_SX522_.jpg" alt="Smart TV 43">
+      <h3>Smart TV 43 </h3>
+      <p>R$1500 </p>
+      <button onclick="adicionarAoCarrinho('Smart TV 43 ',1500 )">Adicionar ao Carrinho</button>
+  </div>
+
+
+
+
+
+
+
+</section>
+
+<h2>Carrinho</h2>
+    <div id="carrinho">
+        <ul id="lista-carrinho"></ul>
+        <p><strong>Total: R$ <span id="total">0</span></strong></p>
+        <button onclick="irParaPagamento()">Finalizar Compra</button>
+</section>
+
+<footer>
+    <p>&copy;Comércio Online TK

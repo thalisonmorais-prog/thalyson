@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        window.onload = function () {
+            let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+            let lista = document.getElementById("lista-final");
+            let total = 0;
+
+            carrinho.forEach(item => {
+                lista.innerHTML += `<li>${item.nome} — R$ ${item.preco}</li>`;
+                total += item.preco;
+            });
+
+            document.getElementById("total-final").innerText = total;
+        }
+    </script>
+    <title>Pagamento</title>
+</head>
+<body>
+
+<header>
+    <h1>Pagamento</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="produtos.html">Produtos</a>
+</nav>
+
+<section>
+    <h2>Resumo da compra</h2>
+    <ul id="lista-final"></ul>
+
+    <p><strong>Total a pagar: R$ <span id="total-final">0</span></strong></p>
+
+    <h2>Dados do Pagamento</h2>
+    <form>
+        <label>Nome no cartão:</label><br>
+        <input type="text"><br><br>
+
+        <label>Número do cartão:</label><br>
+        <input type="text"><br><br>
+
+        <label>Validade:</label><br>
+        <input type="text"><br><br>
+
+        <label>CVV:</label><br>
+        <input type="text"><br><br>
+
+        <button>Pagar</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy;Comércio online TK</p>
+</footer>
+
+</body>
+</html>
+
+

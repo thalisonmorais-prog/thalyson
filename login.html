@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Login</title>
+
+    <style>
+        #login-box {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            margin: 40px auto;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 10px;
+        }
+        #login-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Login</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="produtos.html">Produtos</a>
+</nav>
+
+<section>
+    <div id="login-box">
+        <h2>Entre na sua conta</h2>
+
+        <input type="text" id="usuario" placeholder="Usuário">
+        <input type="password" id="senha" placeholder="Senha">
+
+        <button onclick="fazerLogin()">Login</button>
+
+        <p id="msg" style="color:red;"></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy;Comércio Online TK</p>
+</footer>
+
+</body>
+</html>

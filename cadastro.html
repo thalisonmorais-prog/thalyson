@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Cadastro</title>
+
+    <style>
+        #cadastro-box {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            margin: 40px auto;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 10px;
+        }
+        #cadastro-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cadastro</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<section>
+    <div id="cadastro-box">
+        <h2>Criar Conta</h2>
+
+        <input type="text" id="nome" placeholder="Nome completo">
+        <input type="text" id="usuario" placeholder="Usuário">
+        <input type="password" id="senha" placeholder="Senha">
+
+        <button onclick="cadastrar()">Cadastrar</button>
+
+        <p id="msg" style="color:green;"></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy;Comércio Online TK</p>
+</footer>
+
+</body>
+</html>
